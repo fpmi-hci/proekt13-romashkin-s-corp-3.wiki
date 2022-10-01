@@ -1,4 +1,6 @@
 # `Web Api`
+
+![](https://github.com/fpmi-hci/proekt13-romashkin-s-corp-3/blob/main/images/Swagger/swagger.png)
 ___
 ## `FOOD`
 ## `Get all foods`
@@ -62,23 +64,3 @@ curl -X POST $URL/api/foods
      "food_star" : "A",
       "token":"someToken"}"
 ```
-# USER
-## get all user
-router.get("/api/users/:email", showAUser);
-## create account
-router.post("/api/users/", createAccount);
-CART
-## add to cart
-router.post("/api/cartItem", addItems);
-## get a item in cart
-router.get("/api/cartItem/:user_id/:food_id", getItem);
-## Booking
-router.post("/api/booking", createBooking);
-## Bill Details
-router.post("/api/billdetails", createBillDetails);
-router.get("/api/billdetails/:id", getBillDetailsById);
-## Bill Status
-router.get("/api/billstatus/new", showNewestStatusId);
-router.put("/api/billstatus/paid/:id", updateBillPaid);
-router.put("/api/billstatus/cancel/:id", cancelBillStatus);
-
